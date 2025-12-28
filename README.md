@@ -271,13 +271,3 @@ cd backend
 php artisan test
 ```
 
----
-
-## Additional Features
-
-- Pagination with customizable page size
-- Protected frontend routes
-- Backend feature tests
-- Modal-based task editing
-- Status filtering
-- Real-time UI updates
