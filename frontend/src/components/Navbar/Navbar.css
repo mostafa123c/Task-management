@@ -1,0 +1,154 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e5e9f0;
+}
+
+.navbar-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #1a1d21;
+}
+
+.brand-icon {
+  font-size: 22px;
+  color: #0d9488;
+}
+
+.brand-text {
+  color: #0d9488;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #5e6c84;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.nav-link:hover {
+  background: #f4f6f8;
+  color: #1a1d21;
+}
+
+.nav-link.active {
+  background: rgba(13, 148, 136, 0.08);
+  color: #0d9488;
+}
+
+.nav-link.primary {
+  background: #0d9488;
+  color: white;
+}
+
+.nav-link.primary:hover {
+  background: #0f766e;
+  color: white;
+}
+
+.nav-link svg {
+  font-size: 16px;
+}
+
+.nav-divider {
+  width: 1px;
+  height: 22px;
+  background: #e5e9f0;
+  margin: 0 4px;
+}
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px 4px 4px;
+  background: #f4f6f8;
+  border-radius: 100px;
+  border: 1px solid #e5e9f0;
+}
+
+.user-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #0d9488;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 12px;
+}
+
+.user-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1d21;
+  max-width: 80px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.logout-btn {
+  color: #dc2626 !important;
+}
+
+.logout-btn:hover {
+  background: rgba(220, 38, 38, 0.08) !important;
+}
+
+@media (max-width: 640px) {
+  .navbar-container {
+    padding: 0 16px;
+  }
+
+  .nav-link span {
+    display: none;
+  }
+
+  .nav-link {
+    padding: 8px;
+  }
+
+  .user-name {
+    display: none;
+  }
+
+  .user-menu {
+    padding: 4px;
+  }
+
+  .nav-divider {
+    display: none;
+  }
+}
